@@ -30,15 +30,15 @@ The two main people my website will be aimed at are employers and universities. 
 ### Aesthetics
 >Aesthetics is about making sure your outcome looks and feels right, that it makes sense and has a style that looks good and sticks with most people who use your website.
 
->I will address this by
+>I will address this by making sure my website has style that fits and looks good, which stays and doesn't switch at random points throughout the website, making sure the style is nice to look at as well as unique will make the idea of the website stick harder in the minds of the people who view my website.
 
 ### Functionality
->Functionality is about...
+>Functionality is about having your outcome work the way you've planned, this means looking for errors and bugs inside your outcome, so that when it's finished there are no cracks visible.
 
->I will address this by...
+>I will address this by checking and reviewing my website, making notes of errors and bugs throughout the building process, so if they reappear I have a written note on how to deal with them, when my website is finish I will do one more review of my website, checking and ticking off each part of my website. This will insure my website can be published with no errors hiding with in it and it is fully functional.
 
 ### Usability
->Usability is about...
+>Usability is about making sure your outcome is easy to use by anyone, this means easy navigation and not over complicated pages. Making sure your usability is good makes it so people are more likely to stay on your website instead of leaving due to having no idea where to go or not wanting to read a mess of information.
 
->I will address this by...
+>I will address this by making a clear navigation system at the top and throughout the website as well as not cluttering pages but instead spreading out information, this will make sure to make my website less a eye sore and a puzzle but instead more a nice path which shows and gives descriptions on all my projects.
 
